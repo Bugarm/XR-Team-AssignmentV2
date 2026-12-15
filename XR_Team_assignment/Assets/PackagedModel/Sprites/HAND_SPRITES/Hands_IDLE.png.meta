@@ -1,0 +1,1346 @@
+fileFormatVersion: 2
+guid: 25a565558769bcd4d88ecfa52d183600
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hands_IDLE_0
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 6970
+        width: 854
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07d1e06eeb04294a8dbb660ddfb79e5
+      internalID: 1340892573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_1
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 6970
+        width: 852
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd13bae43bdc14c4782dec5ab3a462f5
+      internalID: 2053670528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_2
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 6970
+        width: 852
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1704dc49195413e4a8a4e9269c5163f1
+      internalID: 1299059831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_3
+      rect:
+        serializedVersion: 2
+        x: 3022
+        y: 6970
+        width: 860
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9f478a520066743ab3ed5acb0dff95
+      internalID: -437477883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_4
+      rect:
+        serializedVersion: 2
+        x: 3994
+        y: 6970
+        width: 856
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee4bd0ecc9a5a249b1e27134e675c1d
+      internalID: -814145715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_5
+      rect:
+        serializedVersion: 2
+        x: 4962
+        y: 6970
+        width: 860
+        height: 1196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c95f1db424e3c4586bfdc3e38829d8
+      internalID: 1881147892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_6
+      rect:
+        serializedVersion: 2
+        x: 5930
+        y: 6970
+        width: 864
+        height: 1196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dceea2bb10a5ad4eb78470adb80f555
+      internalID: 1337721780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_7
+      rect:
+        serializedVersion: 2
+        x: 6894
+        y: 6974
+        width: 864
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a538a6582a0c08d409ac700e4489f2b4
+      internalID: 1671248164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 6938
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85aa5c320f861bb4d8aade71207cf754
+      internalID: -2130334301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_9
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 6938
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d740462719f6dd848ab3731b82012feb
+      internalID: 371466792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_10
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 6938
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e106c2b0062bb448a335b6098fa3cd8
+      internalID: -782973515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_11
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 6938
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96d7c72374fbef346933851dd159fbf6
+      internalID: -1685900591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_12
+      rect:
+        serializedVersion: 2
+        x: 3894
+        y: 6938
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d870aa65263db041b583b828d9c7e0a
+      internalID: 774631949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_13
+      rect:
+        serializedVersion: 2
+        x: 4866
+        y: 6938
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3c001773dbce94c8ee29fe78ed2681
+      internalID: 536402930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_14
+      rect:
+        serializedVersion: 2
+        x: 5834
+        y: 6938
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352220146c18cc647aec67582d7ce366
+      internalID: 1668679936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_15
+      rect:
+        serializedVersion: 2
+        x: 6806
+        y: 6938
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e440870b1cf1f7541ad3e97966fff98e
+      internalID: -1657898876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 5726
+        width: 868
+        height: 1184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57399d9fafec614fb4cd9c1af2e423e
+      internalID: -344000748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_17
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 5726
+        width: 868
+        height: 1184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08825d3699eda674a9c680f9ad2f4cf4
+      internalID: 489199497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_18
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 5726
+        width: 864
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 392e9e1792410f7498832d2c5af5e5e8
+      internalID: -287068762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_19
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 5726
+        width: 864
+        height: 1191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c5002ad3f692d4280d077ce34c19de
+      internalID: -984632777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_20
+      rect:
+        serializedVersion: 2
+        x: 3986
+        y: 5722
+        width: 860
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fbe5bfc5f6a0c40811681f6bdad958
+      internalID: 1093029215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_21
+      rect:
+        serializedVersion: 2
+        x: 4954
+        y: 5722
+        width: 864
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bef4b5a6931b2747963647429211ad8
+      internalID: 2006350893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_22
+      rect:
+        serializedVersion: 2
+        x: 5842
+        y: 5718
+        width: 852
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d4f7aabb740cc43b09db1ace1cfb92
+      internalID: -1094524089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_23
+      rect:
+        serializedVersion: 2
+        x: 6750
+        y: 5718
+        width: 852
+        height: 1208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5dfc44be66e70b40827e60aeae431b0
+      internalID: -71632698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 5686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fcfbf9b1b329024facabf6c28ed38d4
+      internalID: -1517918321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_25
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 5686
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 291ab236e6e826a41b5742493174d419
+      internalID: 1082407762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_26
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 5686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c2ddf364154bc4395f837ebf681601
+      internalID: 964893276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_27
+      rect:
+        serializedVersion: 2
+        x: 2926
+        y: 5686
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53dfe30497832e842bea55585ab340c2
+      internalID: -230462473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_28
+      rect:
+        serializedVersion: 2
+        x: 3894
+        y: 5686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48fdbb805cb26d447a2f8689dcecbb55
+      internalID: -326773473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_29
+      rect:
+        serializedVersion: 2
+        x: 4866
+        y: 5686
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb8cb74db4e12c141be9a65e9acc17aa
+      internalID: 1105039217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_30
+      rect:
+        serializedVersion: 2
+        x: 6714
+        y: 5686
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7a9d0b0925b1f046b710af0e6ad7603
+      internalID: 921215327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_31
+      rect:
+        serializedVersion: 2
+        x: 7618
+        y: 5686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b368e6fe7222fea4c8c00456814aceb1
+      internalID: 655588732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_32
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 4470
+        width: 852
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30127fadd93a824aada44edaa072501
+      internalID: -163831109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_33
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 4466
+        width: 860
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34c6e1e8f0114a4baa2daf2dc65bd9a
+      internalID: -1548924092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_34
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 4466
+        width: 860
+        height: 1204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96975a2b6ad40f4a8bb68ed648ff476
+      internalID: -1530216603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_35
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 4470
+        width: 864
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f035a58a214404cb43e2455da64765
+      internalID: -1870578940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_36
+      rect:
+        serializedVersion: 2
+        x: 3642
+        y: 4470
+        width: 864
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9c770f9913d9542a3c619796f4f551
+      internalID: -815551603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_37
+      rect:
+        serializedVersion: 2
+        x: 4554
+        y: 4474
+        width: 864
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348f38011735a6742bcc833b4072fce9
+      internalID: 1278389048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_38
+      rect:
+        serializedVersion: 2
+        x: 5462
+        y: 4474
+        width: 864
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c2f82b88cbc8e47abf1c839888557b
+      internalID: 583802168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_39
+      rect:
+        serializedVersion: 2
+        x: 6366
+        y: 4474
+        width: 868
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ddd2c6d635580749b49400f60660d8f
+      internalID: -937143699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_40
+      rect:
+        serializedVersion: 2
+        x: 7278
+        y: 4474
+        width: 864
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2ebccdfaaa0ea498192655e5e6d012
+      internalID: -140713562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_41
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 4434
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce86ef89fe5b094bb61aca0c9129c05
+      internalID: 1031360551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_42
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 4434
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a65b9e767cedd464faa072e660af06f1
+      internalID: -121252112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_43
+      rect:
+        serializedVersion: 2
+        x: 2706
+        y: 4434
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92aef9ec39a8d9942a1abdf40ac1316c
+      internalID: 1680780892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_44
+      rect:
+        serializedVersion: 2
+        x: 3614
+        y: 4434
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2504df010bd401a4ab2a8239730b78dc
+      internalID: 14467967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_45
+      rect:
+        serializedVersion: 2
+        x: 4522
+        y: 4434
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2205c3f839eec44a560ca650435db3
+      internalID: -1950543478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_46
+      rect:
+        serializedVersion: 2
+        x: 5426
+        y: 4434
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d1a5ff0ed5ded409ce7d75b419cc0f
+      internalID: 1182684793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_47
+      rect:
+        serializedVersion: 2
+        x: 6334
+        y: 4434
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7d52009a418d843b0ad5f522c4bbea
+      internalID: 1719182201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_48
+      rect:
+        serializedVersion: 2
+        x: 7242
+        y: 4434
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2dcc6042728ca24989a7cc130176b0d
+      internalID: 873551219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_49
+      rect:
+        serializedVersion: 2
+        x: 8150
+        y: 4434
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04bcb0878278fab4cb7c41648ad49617
+      internalID: 39306956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_50
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3226
+        width: 864
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0715f52dda6bd04c9872c2181c4ff42
+      internalID: 1776822607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_51
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 3222
+        width: 860
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cbd4c10ffc4c346b23fb88202d6255
+      internalID: 1743769090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_52
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 3222
+        width: 864
+        height: 1200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281beeca1c3059b45b330d9947bc4863
+      internalID: 1076227030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_53
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 3186
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 947779791c407e14cbcc6de2afebe523
+      internalID: 90647042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_54
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 3186
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c4e1f117f4b4a48aea1b109005f4cd
+      internalID: -2039085864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hands_IDLE_55
+      rect:
+        serializedVersion: 2
+        x: 2706
+        y: 3186
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3769eedab7f3b4981a9485a621404b
+      internalID: -582787223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 2d015d7bf8c47d94f99eecdd6ba34577
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Hands_IDLE_0: 1340892573
+      Hands_IDLE_1: 2053670528
+      Hands_IDLE_10: -782973515
+      Hands_IDLE_11: -1685900591
+      Hands_IDLE_12: 774631949
+      Hands_IDLE_13: 536402930
+      Hands_IDLE_14: 1668679936
+      Hands_IDLE_15: -1657898876
+      Hands_IDLE_16: -344000748
+      Hands_IDLE_17: 489199497
+      Hands_IDLE_18: -287068762
+      Hands_IDLE_19: -984632777
+      Hands_IDLE_2: 1299059831
+      Hands_IDLE_20: 1093029215
+      Hands_IDLE_21: 2006350893
+      Hands_IDLE_22: -1094524089
+      Hands_IDLE_23: -71632698
+      Hands_IDLE_24: -1517918321
+      Hands_IDLE_25: 1082407762
+      Hands_IDLE_26: 964893276
+      Hands_IDLE_27: -230462473
+      Hands_IDLE_28: -326773473
+      Hands_IDLE_29: 1105039217
+      Hands_IDLE_3: -437477883
+      Hands_IDLE_30: 921215327
+      Hands_IDLE_31: 655588732
+      Hands_IDLE_32: -163831109
+      Hands_IDLE_33: -1548924092
+      Hands_IDLE_34: -1530216603
+      Hands_IDLE_35: -1870578940
+      Hands_IDLE_36: -815551603
+      Hands_IDLE_37: 1278389048
+      Hands_IDLE_38: 583802168
+      Hands_IDLE_39: -937143699
+      Hands_IDLE_4: -814145715
+      Hands_IDLE_40: -140713562
+      Hands_IDLE_41: 1031360551
+      Hands_IDLE_42: -121252112
+      Hands_IDLE_43: 1680780892
+      Hands_IDLE_44: 14467967
+      Hands_IDLE_45: -1950543478
+      Hands_IDLE_46: 1182684793
+      Hands_IDLE_47: 1719182201
+      Hands_IDLE_48: 873551219
+      Hands_IDLE_49: 39306956
+      Hands_IDLE_5: 1881147892
+      Hands_IDLE_50: 1776822607
+      Hands_IDLE_51: 1743769090
+      Hands_IDLE_52: 1076227030
+      Hands_IDLE_53: 90647042
+      Hands_IDLE_54: -2039085864
+      Hands_IDLE_55: -582787223
+      Hands_IDLE_6: 1337721780
+      Hands_IDLE_7: 1671248164
+      Hands_IDLE_8: -2130334301
+      Hands_IDLE_9: 371466792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
